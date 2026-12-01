@@ -747,6 +747,7 @@
   <commonModules>CommonModule.ОценкаПроизводительностиКлиентСервер</commonModules>
   <commonModules>CommonModule.ОценкаПроизводительностиПовтИсп</commonModules>
   <commonModules>CommonModule.ОценкаПроизводительностиСлужебный</commonModules>
+  <commonModules>CommonModule.ДОМР_ДоработкаФорм</commonModules>
   <commonModules>CommonModule.ПодключаемыеКоманды</commonModules>
   <commonModules>CommonModule.ПодключаемыеКомандыВызовСервера</commonModules>
   <commonModules>CommonModule.ПодключаемыеКомандыКлиент</commonModules>
@@ -1178,6 +1179,8 @@
   <catalogs>Catalog.ГруппыВнешнихПользователей</catalogs>
   <catalogs>Catalog.ГруппыДоступа</catalogs>
   <catalogs>Catalog.ГруппыПользователей</catalogs>
+  <catalogs>Catalog.ДОМР_КонтактныеЛицаКонтрагентов</catalogs>
+  <catalogs>Catalog.ДОМР_ДолжностиКонтактныхЛиц</catalogs>
   <catalogs>Catalog.ДоговорыКонтрагентов</catalogs>
   <catalogs>Catalog.ДоговорыКонтрагентовПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.ДополнительныеОтчетыИОбработки</catalogs>

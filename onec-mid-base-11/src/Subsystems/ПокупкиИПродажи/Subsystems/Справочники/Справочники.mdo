@@ -10,6 +10,8 @@
   <content>Catalog.Контрагенты</content>
   <content>Catalog.Номенклатура</content>
   <content>Catalog.НоменклатурныеГруппы</content>
+  <content>Catalog.ДОМР_КонтактныеЛицаКонтрагентов</content>
+  <content>Catalog.ДОМР_ДолжностиКонтактныхЛиц</content>
   <content>Catalog.ДоговорыКонтрагентов</content>
   <content>Catalog.Организации</content>
   <parentSubsystem>Subsystem.ПокупкиИПродажи</parentSubsystem>
