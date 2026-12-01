@@ -161,7 +161,7 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="2a925b18-ae76-405e-85e7-794a4ec5f146">
-    <name>СогласованнаяСкидка</name>
+    <name>ДОМР_СогласованнаяСкидка</name>
     <synonym>
       <key>ru</key>
       <value>Согласованная скидка</value>
